@@ -19,7 +19,7 @@ This project is great for video privacy, live streaming, CCTV feeds, and AI/ML b
 
 (Add your screenshots or GIF here if you want)
 
-🛠️ Tech Stack
+🛠️ Tech Stack.
 
 Python 3.x
 
